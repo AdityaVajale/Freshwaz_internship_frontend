@@ -20,7 +20,7 @@ import PathologyOrderReport from "./pages/PathologyOrderReport";
 import NotFound from "./pages/NotFound";
 import Login from "./pages/Login";
 import Marketing from "./pages/Marketing";
-
+import VendorSignup from "./pages/VendorSignup";
 
 const queryClient = new QueryClient();
 
@@ -168,6 +168,12 @@ const App = () => {
                 </Layout>
               </ProtectedRoute>
             }/>
+            
+            <Route path="/signup" 
+            element={<VendorSignup />}
+             />
+     {/*       <Route path="/login"
+            element={<Login />} /> */}
 
             <Route path="*" element={<NotFound />} />
           </Routes>
